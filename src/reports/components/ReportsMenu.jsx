@@ -6,6 +6,10 @@ import PlayCircleFilledIcon from '@mui/icons-material/PlayCircleFilled';
 import NotificationsActiveIcon from '@mui/icons-material/NotificationsActive';
 import PlaceIcon from '@mui/icons-material/Place';
 import FormatListBulletedIcon from '@mui/icons-material/FormatListBulleted';
+import AvTimerIcon from '@mui/icons-material/AvTimer';
+import LocalGasStationIcon from '@mui/icons-material/LocalGasStation';
+import FenceIcon from '@mui/icons-material/Fence';
+import BuildIcon from '@mui/icons-material/Build';
 import TrendingUpIcon from '@mui/icons-material/TrendingUp';
 import BarChartIcon from '@mui/icons-material/BarChart';
 import RouteIcon from '@mui/icons-material/Route';
@@ -83,6 +87,30 @@ const ReportsMenu = () => {
           link={buildLink('/reports/summary')}
           icon={<FormatListBulletedIcon />}
           selected={location.pathname === '/reports/summary'}
+        />
+        <MenuItem
+          title={t('reportEngineHours')}
+          link={buildLink('/reports/engine-hours')}
+          icon={<AvTimerIcon />}
+          selected={location.pathname === '/reports/engine-hours'}
+        />
+        <MenuItem
+          title={t('reportFuelConsumption')}
+          link={buildLink('/reports/fuel')}
+          icon={<LocalGasStationIcon />}
+          selected={location.pathname === '/reports/fuel'}
+        />
+        <MenuItem
+          title={t('reportGeofenceCompliance')}
+          link={buildLink('/reports/geofence-compliance')}
+          icon={<FenceIcon />}
+          selected={location.pathname === '/reports/geofence-compliance'}
+        />
+        <MenuItem
+          title={t('reportMaintenance')}
+          link={buildLink('/reports/maintenance')}
+          icon={<BuildIcon />}
+          selected={location.pathname === '/reports/maintenance'}
         />
         <MenuItem
           title={t('reportChart')}
